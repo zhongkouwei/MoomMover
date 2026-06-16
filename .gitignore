@@ -5,3 +5,6 @@ DerivedData/
 .DS_Store
 MoomMover.app/
 Resources/MoomMover.iconset/
+Resources/MoomMover-1024.png
+Resources/MoomMover.icns
+Resources/StatusIconTemplate.png
